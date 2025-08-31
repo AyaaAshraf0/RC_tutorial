@@ -1,0 +1,9 @@
+topics:
+  - ros_topic_name: /fast_clock
+    gz_topic_name: /clock
+    ros_type: rosgraph_msgs/msg/Clock
+    gz_type: gz.msgs.Clock
+    qos_profile:
+      reliability: best_effort
+      history: keep_last
+      depth: 10
